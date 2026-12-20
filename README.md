@@ -26,4 +26,5 @@ Além dos módulos já estruturados acima, o plano de estudo inclui:
 
 - **Tools / MCP (Model Context Protocol)** — padronização de como uma IA se conecta a ferramentas externas.
 - **Automação de processos** — fluxos que executam ações de ponta a ponta sem intervenção manual.
-- **Projeto final** — um sistema completo que integra todos os módulos anteriores.
+- **Projeto final** — um sistema completo que integra todos os módulos anteriores: 
+-----------------> **Professor IA** -Assistente educacional em Java e Spring Boot que conversa com um modelo de linguagem, consulta documentos (RAG) e usa ferramentas de forma segura.
